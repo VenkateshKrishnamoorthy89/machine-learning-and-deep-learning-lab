@@ -1,0 +1,33 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local input copies and generated files
+data/
+datasets/
+outputs/
+artifacts/
+checkpoints/
+runs/
+*.csv
+*.tsv
+*.data
+*.xlsx
+*.jpeg
+*.jpg
+*.png
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+*.npz
+*.zip
