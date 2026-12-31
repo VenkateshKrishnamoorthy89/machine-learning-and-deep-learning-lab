@@ -1,6 +1,6 @@
 # Machine Learning and Deep Learning Lab
 
-A local portfolio of 16 technical learning projects spanning predictive modeling, text and image processing, recommendation, forecasting, reinforcement learning, and applied statistics.
+A portfolio of 16 technical learning projects spanning predictive modeling, text and image processing, recommendation, forecasting, reinforcement learning, and applied statistics.
 
 ## Project catalog
 
@@ -29,7 +29,7 @@ Use an existing Python environment with the libraries listed for the project. Th
 
 ## Input data
 
-The 17 local input files are alongside their scripts under the filenames below. CSVs are comma-delimited with headers unless specified. The files are local copies of the supplied course inputs. The 17 supplied inputs are included for use in this private repository. Public redistribution terms for these copies remain unverified. Ignore rules cover additional local datasets and generated outputs. The tweet exports, participant records and reader data contain user-related fields.
+The 17 local input files are alongside their scripts under the filenames below. CSVs are comma-delimited with headers unless specified. The files are local copies of the supplied course inputs. The repository owner has confirmed permission to publicly redistribute these 17 supplied inputs. Use the included data responsibly and respect applicable data-use terms. Ignore rules cover additional local datasets and generated outputs. The tweet exports, participant records and reader data contain user-related fields.
 
 - **Used car pricing**. `cars.csv` with `year`, `brand`, `model_name`, `price`, `distance_travelled(kms)`, `fuel_type`, `city`, `brand_rank`, `car_age`.
 - **Loan repayment risk**. `loan_borowwer_data.csv` with `credit.policy`, `purpose`, `int.rate`, `installment`, `log.annual.inc`, `dti`, `fico`, `days.with.cr.line`, `revol.bal`, `revol.util`, `inq.last.6mths`, `delinq.2yrs`, `pub.rec`, `not.fully.paid`.
